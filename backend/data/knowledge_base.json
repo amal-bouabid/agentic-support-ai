@@ -1,0 +1,88 @@
+{
+  "documents": [
+    {
+      "title": "How to Reset Your Password",
+      "category": "account",
+      "tags": ["password", "reset", "login", "account"],
+      "source": "help_center",
+      "content": "To reset your password: 1) Go to the login page and click 'Forgot Password'. 2) Enter your registered email address. 3) Check your inbox for a reset link (valid for 24 hours). 4) Click the link and create a new password (minimum 8 characters, must include uppercase, number, and special character). 5) Log in with your new credentials. If you don't receive the email within 5 minutes, check your spam folder or contact support."
+    },
+    {
+      "title": "Billing and Payment FAQ",
+      "category": "billing",
+      "tags": ["billing", "payment", "invoice", "subscription", "refund"],
+      "source": "help_center",
+      "content": "Payment Methods: We accept Visa, Mastercard, American Express, and PayPal. Invoices are generated automatically on the 1st of each month and sent via email. For subscription changes, upgrades take effect immediately while downgrades apply at the next billing cycle. Refund Policy: We offer a 30-day money-back guarantee for annual plans. Monthly plans can be cancelled anytime but are non-refundable for the current period. To request a refund, contact billing@support.ai with your order number."
+    },
+    {
+      "title": "Troubleshooting Login Issues",
+      "category": "technical",
+      "tags": ["login", "authentication", "2fa", "access", "locked"],
+      "source": "help_center",
+      "content": "Common login issues and solutions: (1) Account locked after 5 failed attempts - wait 30 minutes or request an unlock email. (2) Two-Factor Authentication issues - ensure your authenticator app time is synced. Use backup codes if needed (found in security settings). (3) Browser issues - clear cache and cookies, try incognito mode or a different browser. (4) SSO problems - ensure your organization's SSO provider is active. Contact your IT administrator for SSO configuration issues."
+    },
+    {
+      "title": "API Integration Guide",
+      "category": "technical",
+      "tags": ["api", "integration", "developer", "webhook", "sdk"],
+      "source": "documentation",
+      "content": "Our REST API uses OAuth 2.0 for authentication. Rate limits: Free tier - 100 requests/hour, Pro - 1000 requests/hour, Enterprise - unlimited. API keys can be generated in Settings > API > Create Key. Webhooks are available for real-time event notifications. Supported SDKs: Python, JavaScript, Go, Ruby. API documentation is available at docs.yourproduct.com/api. For integration support, join our developer community at community.yourproduct.com."
+    },
+    {
+      "title": "Cancellation and Subscription Management",
+      "category": "billing",
+      "tags": ["cancel", "subscription", "downgrade", "upgrade", "plan"],
+      "source": "help_center",
+      "content": "To cancel your subscription: Go to Settings > Billing > Cancel Subscription. Your access continues until the end of the current billing period. Data is retained for 30 days after cancellation. To upgrade: Settings > Billing > Change Plan. Upgrades are prorated and charged immediately. To pause: Available for annual plans only - go to Settings > Billing > Pause (up to 3 months). For enterprise custom plans, contact sales@yourproduct.com."
+    },
+    {
+      "title": "Data Export and Privacy",
+      "category": "account",
+      "tags": ["data", "export", "privacy", "gdpr", "delete"],
+      "source": "help_center",
+      "content": "Export your data: Settings > Privacy > Export Data. You will receive a download link via email within 24 hours containing all your data in JSON/CSV format. Account deletion: Settings > Privacy > Delete Account. This is irreversible and deletes all data within 30 days. GDPR requests: Submit a data subject request at privacy@yourproduct.com. We respond within 72 hours. We comply with GDPR, CCPA, and SOC 2 Type II standards."
+    },
+    {
+      "title": "Product Features Overview",
+      "category": "product",
+      "tags": ["features", "dashboard", "analytics", "collaboration", "workspace"],
+      "source": "documentation",
+      "content": "Core Features: Real-time dashboard with customizable widgets. Collaboration tools: shared workspaces, comments, @mentions. Automation: rule-based triggers, scheduled reports, Zapier/Make integration. Analytics: custom reports, data visualization, export to CSV/PDF. Mobile app: iOS and Android with offline mode. Integrations: Slack, Jira, Salesforce, Google Workspace, Microsoft 365. Storage: Free (5GB), Pro (50GB), Enterprise (unlimited). Advanced features include AI-powered insights, custom branding, and SSO."
+    },
+    {
+      "title": "Shipping and Delivery Policy",
+      "category": "shipping",
+      "tags": ["shipping", "delivery", "tracking", "returns", "lost package"],
+      "source": "help_center",
+      "content": "Standard shipping: 5-7 business days (free over $50). Express shipping: 2-3 business days ($9.99). Overnight: available for orders placed before 2 PM EST ($24.99). Tracking: You will receive a tracking number via email once your order ships. Use it on our website or the carrier's site. Returns: 30-day return policy for unused items in original packaging. Initiate returns at yourproduct.com/returns. Refunds processed within 5-10 business days. Lost packages: Contact support after 10 business days with your order number."
+    },
+    {
+      "title": "Two-Factor Authentication Setup",
+      "category": "account",
+      "tags": ["2fa", "security", "authentication", "mfa", "totp"],
+      "source": "help_center",
+      "content": "Enable 2FA for enhanced security: Settings > Security > Two-Factor Authentication > Enable. Supported methods: (1) Authenticator App (recommended) - Google Authenticator, Authy, or Microsoft Authenticator. Scan the QR code shown. (2) SMS - enter your phone number to receive codes via text. (3) Hardware key - supports YubiKey and FIDO2 devices. Save your backup codes in a secure location - these allow access if you lose your primary 2FA device. To disable 2FA, you must verify your identity with your current 2FA method."
+    },
+    {
+      "title": "Refund Request Process",
+      "category": "refund",
+      "tags": ["refund", "money back", "charge", "dispute", "chargeback"],
+      "source": "help_center",
+      "content": "Eligible refunds: Annual plan within 30 days, duplicate charges, billing errors, unauthorized charges. To request a refund: email billing@yourproduct.com with subject 'Refund Request - [Order Number]'. Include your account email, order number, reason for refund, and amount. Processing time: 5-10 business days to original payment method. For urgent disputes, contact your bank directly for chargeback assistance. Non-refundable: monthly subscriptions, add-on purchases, domain registration fees. If your request is denied, you may appeal within 14 days."
+    },
+    {
+      "title": "Performance and Uptime",
+      "category": "technical",
+      "tags": ["performance", "uptime", "slow", "outage", "status"],
+      "source": "documentation",
+      "content": "Our SLA guarantees 99.9% uptime. Check real-time status at status.yourproduct.com. Subscribe to status updates for automatic notifications. If you experience slowness: (1) Check your internet connection speed. (2) Clear browser cache. (3) Disable browser extensions. (4) Try a different browser or device. (5) Check if there's a known incident on our status page. Performance issues specific to your account (large datasets, complex reports) may require optimization - contact support for a performance audit."
+    },
+    {
+      "title": "Team and User Management",
+      "category": "account",
+      "tags": ["team", "users", "roles", "permissions", "invite"],
+      "source": "help_center",
+      "content": "Invite team members: Settings > Team > Invite Members. Enter email addresses and select their role. Roles: Owner (full access), Admin (manage settings and users), Editor (create and edit content), Viewer (read-only). Bulk invite via CSV upload available for Enterprise plans. Remove members: Settings > Team > click member > Remove. Their content is reassigned to the account owner. Transferring ownership: Settings > Team > select member > Transfer Ownership. For SSO user provisioning, configure SCIM in Settings > Security > SCIM Provisioning."
+    }
+  ]
+}
