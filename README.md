@@ -344,8 +344,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-Built with ❤️ using LangGraph, FastAPI, and React
 
-**[⭐ Star this repo if you find it useful!](https://github.com/amal-bouabid/agentic-support-ai)**
+
 
 </div>
