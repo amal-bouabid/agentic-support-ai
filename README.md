@@ -13,7 +13,6 @@
 
 *Multi-agent orchestration · RAG with ChromaDB · Human-in-the-loop · LangGraph stateful graphs*
 
-[Documentation](#architecture) · [Quick Start](#quick-start)
 
 </div>
 
